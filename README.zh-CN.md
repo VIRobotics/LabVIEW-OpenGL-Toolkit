@@ -37,7 +37,7 @@
 
 ## 许可证
 
-本工具包采用**双重许可模式**（不设年收入门槛）：
+本工具包采用**双重许可模式**：
 
 `SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-VIRobotics-Commercial`
 
