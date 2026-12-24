@@ -1,0 +1,42 @@
+#VRML V2.0 utf8
+# Two finger robot gripper. Coordinates are Y-up, in scene units.
+DEF GRIPPER Transform {
+  children [
+    Shape {
+      appearance Appearance { material Material { diffuseColor 0.20 0.60 0.72 shininess 0.65 } }
+      geometry Cylinder { radius 0.29 height 0.22 }
+    }
+    Transform {
+      translation 0 0.23 0
+      children [
+        Shape {
+          appearance Appearance { material Material { diffuseColor 0.21 0.32 0.38 shininess 0.6 } }
+          geometry Box { size 0.78 0.25 0.42 }
+        }
+      ]
+    }
+    DEF LEFT_FINGER Transform {
+      translation -0.31 0.55 0
+      children [
+        DEF FINGER Shape {
+          appearance Appearance { material Material { diffuseColor 0.67 0.76 0.81 shininess 0.7 } }
+          geometry Box { size 0.15 0.55 0.30 }
+        }
+        Transform {
+          translation 0.10 0.22 0
+          children [ DEF PAD Shape {
+            appearance Appearance { material Material { diffuseColor 0.14 0.21 0.26 shininess 0.15 } }
+            geometry Box { size 0.20 0.12 0.30 }
+          } ]
+        }
+      ]
+    }
+    DEF RIGHT_FINGER Transform {
+      translation 0.31 0.55 0
+      children [
+        USE FINGER
+        Transform { translation -0.10 0.22 0 children [ USE PAD ] }
+      ]
+    }
+  ]
+}
