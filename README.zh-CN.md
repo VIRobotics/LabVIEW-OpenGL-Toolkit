@@ -57,3 +57,4 @@
 
 - 官方网站 — [www.virobotics.net](https://www.virobotics.net/)
 - 商业许可与一般咨询 — [lijunqing@virobotics.net](mailto:lijunqing@virobotics.net), [kxli0212@gmail.com](mailto:kxli0212@gmail.com)
+- 交流讨论 QQ 群 — 664108337
