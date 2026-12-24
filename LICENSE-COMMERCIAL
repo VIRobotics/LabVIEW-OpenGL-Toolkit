@@ -25,9 +25,12 @@ the following two licenses:
      agreement from VIRobotics, Inc. for proprietary or closed-source use
      without AGPL-3.0 obligations (Section 3).
 
-By downloading, copying, installing, modifying, distributing, or otherwise
-using this Software, you agree to comply with the terms of the license option
-you select.
+Your rights and obligations depend on the license option you select. If you
+select Option 1, the GNU AGPL-3.0 governs as provided in its own text. Merely
+receiving or running a copy under Option 1 does not, by itself, constitute
+acceptance of the GNU AGPL-3.0 or require a Commercial License. If you select
+Option 2, your rights and obligations are set out in the separate signed
+Commercial License.
 
 --------------------------------------------------------------------------------
 1. SCOPE OF SOFTWARE
@@ -50,17 +53,30 @@ associated documentation provided by VIRobotics, Inc.
       Text: https://www.gnu.org/licenses/agpl-3.0.txt
 
 2.2 Core Obligations (Summary). GNU AGPL-3.0 is a strong-copyleft license.
-    In general, if you distribute the Software or any modified, linked,
-    embedded, or bundled work incorporating the Software (including compiled
-    LabVIEW executables, installers, or libraries), or make its functionality
-    available to users remotely over a computer network (such as a SaaS
-    platform, cloud API, or web service), you must:
+    Subject to its specific terms and exceptions, you must, as applicable:
     (a) Retain all copyright notices, author attributions, and applicable
-        license notices; and
-    (b) Make the complete corresponding source code of your entire combined or
-        derivative work publicly available under the GNU AGPL-3.0 license.
+        license notices when conveying the Software or a work based on it;
+    (b) When conveying source code or object code, satisfy the applicable
+        licensing and Corresponding Source requirements of Sections 4 through
+        6 of GNU AGPL-3.0; and
+    (c) If you modify the Software and your modified version supports remote
+        network interaction, prominently offer all users interacting with it
+        remotely an opportunity to receive the Corresponding Source of your
+        version at no charge, as required by Section 13 of GNU AGPL-3.0.
+    Separate and independent works included in a mere aggregate are not
+    automatically subject to GNU AGPL-3.0. Whether linking, embedding, or
+    bundling creates a work based on the Program depends on the relevant facts
+    and applicable law; this summary does not expand the license's scope.
 
-2.3 Precedence. The summary in Section 2.2 is provided for convenience only.
+2.3 Internal Use. Use that involves neither conveying the Software nor remote
+    network interaction with a modified version of it — for example running the
+    Software inside a single legal entity without distributing it and without
+    exposing it to users over a computer network — is not subject to the
+    obligations in Section 2.2, because Sections 2 and 13 of GNU AGPL-3.0 attach
+    no conditions to such use. Such internal use does not require a Commercial
+    License.
+
+2.4 Precedence. The summary in Section 2.2 is provided for convenience only.
     Option 1 is governed strictly by the official, unmodified GNU AGPL-3.0
     text published by the Free Software Foundation, with no additional
     restrictions attached.
@@ -68,20 +84,28 @@ associated documentation provided by VIRobotics, Inc.
 --------------------------------------------------------------------------------
 3. OPTION 2 — COMMERCIAL / ENTERPRISE LICENSE
 --------------------------------------------------------------------------------
-3.1 When Required. If you do not wish to comply with the terms of GNU AGPL-3.0
-    (in particular its strong-copyleft and source-code disclosure obligations),
-    you MUST obtain a separate, signed written Commercial License from
-    VIRobotics, Inc. prior to using, deploying, or distributing the Software.
-    Typical scenarios requiring a Commercial License include:
-    (a) Closed-source or proprietary commercial software products and customer
-        deliverables;
-    (b) Internal company tools or enterprise workflows where you do not wish
-        to open-source your codebase under GNU AGPL-3.0;
-    (c) Embedding or bundling the Software into hardware devices, industrial
-        equipment, or compiled LabVIEW applications (such as EXE, Installer,
-        or Packed Project Library / PPL) without disclosing your source code;
-    (d) Commercial SaaS platforms, cloud APIs, or hosted network services
-        operated without GNU AGPL-3.0 network source-code disclosure.
+3.1 When Required. If you engage in activities for which GNU AGPL-3.0
+    requires source-code disclosure or other copyleft compliance, but do not
+    wish to comply with those terms, you MUST obtain a separate, signed written
+    Commercial License from VIRobotics, Inc. before engaging in those
+    activities. Merely receiving or running the Software, or the internal use
+    described in Section 2.3, does not by itself require a Commercial License.
+    Typical scenarios in which a Commercial License is needed to avoid
+    applicable GNU AGPL-3.0 obligations include:
+    (a) Conveying closed-source or proprietary commercial software products or
+        customer deliverables that include or are based on the Software;
+    (b) Internal company tools or enterprise workflows that are conveyed to
+        another legal entity (for example an affiliate or subsidiary), or whose
+        modified version is made available to users over a computer network,
+        where you do not wish to comply with the corresponding GNU AGPL-3.0
+        source-code obligations;
+    (c) Conveying hardware devices, industrial equipment, or compiled LabVIEW
+        applications (such as EXE, Installer, or Packed Project Library / PPL)
+        that include or are based on the Software without disclosing the source
+        code required by GNU AGPL-3.0;
+    (d) Operating a modified version of the Software as a commercial SaaS
+        platform, cloud API, or hosted network service without providing the
+        network source-code offer required by Section 13 of GNU AGPL-3.0.
 
 3.2 Commercial Benefits & Contact. A Commercial License grants tailored rights
     for proprietary/closed-source use and optional technical support under a
@@ -102,32 +126,47 @@ under the selected license option are reserved by VIRobotics, Inc.
 --------------------------------------------------------------------------------
 5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
 --------------------------------------------------------------------------------
-EXCEPT AS EXPRESSLY AGREED OTHERWISE IN A SEPARATE, SIGNED COMMERCIAL LICENSE,
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
-VIROBOTICS, INC., OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
-FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
-IN THE SOFTWARE.
+For Option 1, the warranty disclaimer and limitation of liability in Sections
+15 through 17 of GNU AGPL-3.0 apply. For Option 2, warranty and liability terms
+are governed by the separate, signed Commercial License.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, AND EXCEPT AS EXPRESSLY
+PROVIDED IN THE APPLICABLE LICENSE, THE SOFTWARE IS PROVIDED "AS IS", WITHOUT
+WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
+NONINFRINGEMENT. IN NO EVENT SHALL VIROBOTICS, INC., OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 6. GOVERNING LAW & CONTROLLING LANGUAGE
 --------------------------------------------------------------------------------
-6.1 Governing Law & Jurisdiction. This Dual License notice and any
-    Commercial License agreement shall be governed by and construed in
-    accordance with the laws of the People's Republic of China, without
-    regard to its conflict of law principles. Any dispute arising out of
-    or in connection with this Dual License notice or any Commercial License
-    agreement (unless otherwise agreed in writing therein) shall be submitted
-    to the jurisdiction of the competent people's court in Xuhui District,
-    Shanghai, People's Republic of China.
+6.1 Governing Law & Jurisdiction. Unless otherwise agreed in a signed
+    Commercial License, this Dual License notice (excluding the GNU AGPL-3.0
+    text and the rights granted under Option 1) and any Commercial License
+    agreement shall be governed by and construed in accordance with the laws
+    of the People's Republic of China, without regard to its conflict of law
+    principles. Any dispute arising out of or in connection with this Dual
+    License notice or any Commercial License agreement (unless otherwise agreed
+    in writing therein) shall be submitted to the jurisdiction of the competent
+    people's court in Xuhui District, Shanghai, People's Republic of China.
+    Nothing in this Section 6 imposes additional restrictions on the exercise
+    of rights granted under Option 1.
 
 6.2 Controlling Language. For Option 1 (GNU AGPL-3.0), the official English
     text published by the Free Software Foundation controls. For this Dual
     License notice, in the event of any discrepancy, ambiguity, or conflict
     between the English version and the Chinese version, the English version
     shall prevail.
+
+--------------------------------------------------------------------------------
+7. THIRD-PARTY COMPONENTS
+--------------------------------------------------------------------------------
+Third-party components, if any, remain governed by their own license terms and
+notices. Option 2 applies only to Software for which VIRobotics, Inc. owns or
+controls the rights necessary to grant that option and does not replace or
+override any third-party license obligations.
 
 
 ================================================================================
@@ -142,8 +181,9 @@ PART II — 中文版本（CHINESE VERSION）
   2. 方案二 —— 商业/企业许可：向 VIRobotics, Inc. 获取单独签署的书面商业许可，
      用于专有或闭源场景，免除 AGPL-3.0 义务（第 3 条）。
 
-下载、复制、安装、修改、分发或以其他方式使用本软件，即表示您同意遵守您所选许可
-方案的全部条款。
+您的权利与义务取决于您选择的许可方案。选择方案一时，GNU AGPL-3.0 按其自身条款适用。
+仅接收或运行方案一项下的副本本身不构成对 GNU AGPL-3.0 的接受，也不需要取得商业许可。
+选择方案二时，您的权利与义务以另行签署的商业许可为准。
 
 --------------------------------------------------------------------------------
 1. 软件范围
@@ -162,28 +202,40 @@ PART II — 中文版本（CHINESE VERSION）
       HTML 原文：https://www.gnu.org/licenses/agpl-3.0.html
       TXT 原文： https://www.gnu.org/licenses/agpl-3.0.txt
 
-2.2 核心义务（摘要）。GNU AGPL-3.0 为强传染（Strong Copyleft）开源协议。通常
-    情况下，如您对外分发本软件，或分发任何包含本软件的修改、链接、嵌入或打包
-    作品（包括编译后的 LabVIEW 可执行文件、安装程序或库文件），或通过计算机网络
-    向用户远程提供其功能（如 SaaS 平台、云端 API 或 Web 服务），您必须：
-    (a) 保留所有版权声明、作者署名及适用的许可证声明；并且
-    (b) 按 GNU AGPL-3.0 许可协议公开发布您整个组合作品或衍生作品的完整对应源代码。
+2.2 核心义务（摘要）。GNU AGPL-3.0 为强传染（Strong Copyleft）开源协议。在遵守其
+    具体条款及例外的前提下，您须根据适用情形履行以下义务：
+    (a) 在传递本软件或基于本软件的作品时，保留所有版权声明、作者署名及适用的
+        许可证声明；
+    (b) 在传递源代码或目标代码时，按照 GNU AGPL-3.0 第 4 至第 6 条履行适用的
+        许可及完整对应源代码提供义务；并且
+    (c) 如您修改本软件，且修改版支持远程网络交互，须按照 GNU AGPL-3.0 第 13 条，
+        向所有与其远程交互的用户显著提供以免费方式获取该修改版对应源代码的机会。
+    仅构成聚合（Aggregate）的独立作品不会因此自动适用 GNU AGPL-3.0。链接、嵌入或
+    打包是否形成基于本程序的作品，取决于相关事实及适用法律；本摘要不扩大许可范围。
 
-2.3 文本效力顺序。第 2.2 条摘要仅供阅读便利。方案一严格受自由软件基金会发布的
+2.3 内部使用。既不传递本软件、也不通过计算机网络与其修改版进行远程交互的使用——
+    例如在单一法人内部运行本软件，既不对外分发，也不通过网络向用户提供——不受
+    第 2.2 条义务约束，因为 GNU AGPL-3.0 第 2 条与第 13 条对该等使用不附加条件。
+    该等内部使用无需商业许可。
+
+2.4 文本效力顺序。第 2.2 条摘要仅供阅读便利。方案一严格受自由软件基金会发布的
     官方未修改版 GNU AGPL-3.0 原文约束，不附加任何额外限制。
 
 --------------------------------------------------------------------------------
 3. 方案二 —— 商业/企业许可
 --------------------------------------------------------------------------------
-3.1 适用情形。如您不希望遵守 GNU AGPL-3.0 的条款（特别是其强传染（Copyleft）
-    与源代码公开义务），您必须在使用、部署或分发本软件前，向 VIRobotics, Inc. 获取
-    单独签署的书面商业许可。需要商业许可的典型情形包括：
-    (a) 闭源或专有商业软件产品及客户交付项目；
-    (b) 公司内部工具或企业工作流，且不希望按 GNU AGPL-3.0 公开自身代码库；
-    (c) 将本软件嵌入或打包至硬件设备、工业设备或编译后的 LabVIEW 应用程序（如
-        EXE、安装程序或打包项目库 PPL），且不公开自身源代码；
-    (d) 商业 SaaS 平台、云端 API 或托管网络服务，且不按 GNU AGPL-3.0 履行网络
-        服务源代码公开义务。
+3.1 适用情形。如您从事 GNU AGPL-3.0 要求履行源代码提供或其他 Copyleft 义务的
+    活动，但不希望遵守这些条款，则必须在从事该等活动前，向 VIRobotics, Inc. 获取
+    单独签署的书面商业许可。仅接收或运行本软件，或第 2.3 条所述的内部使用，本身
+    均不要求取得商业许可。为避免适用的 GNU AGPL-3.0 义务而需要商业许可的典型情形包括：
+    (a) 传递包含本软件或基于本软件的闭源、专有商业软件产品或客户交付成果；
+    (b) 公司内部工具或企业工作流被传递给其他法人（如关联公司、子公司），或其
+        修改版通过计算机网络向用户提供，且不希望履行 GNU AGPL-3.0 相应的源代码
+        提供义务；
+    (c) 传递包含本软件或基于本软件的硬件设备、工业设备或编译后的 LabVIEW 应用程序
+        （如 EXE、安装程序或打包项目库 PPL），且不提供 GNU AGPL-3.0 要求的源代码；
+    (d) 将本软件的修改版作为商业 SaaS 平台、云端 API 或托管网络服务运营，且不提供
+        GNU AGPL-3.0 第 13 条要求的网络源代码获取途径。
 
 3.2 商业权益与联系方式。商业许可通过与 VIRobotics, Inc. 签署的独立书面协议，
     授予专有/闭源使用权及可选的技术支持服务。如需咨询或购买商业许可，请联系：
@@ -200,20 +252,31 @@ PART II — 中文版本（CHINESE VERSION）
 --------------------------------------------------------------------------------
 5. 免责声明与责任限制
 --------------------------------------------------------------------------------
-除非在另行签署的商业许可协议中另有明确约定，本软件按“现状”（AS IS）提供，不附带
-任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及非侵权担保。在任何情况
-下，VIRobotics, Inc. 或版权持有人均不对因本软件或使用或以其他方式处置本软件而
+方案一适用 GNU AGPL-3.0 第 15 至第 17 条的免责声明与责任限制；方案二的担保与责任
+条款以另行签署的商业许可为准。
+
+在适用法律允许的最大范围内，除适用许可另有明确约定外，本软件按“现状”（AS IS）提供，
+不附带任何明示或暗示的担保，包括但不限于适销性、特定用途适用性及非侵权担保。在任何
+情况下，VIRobotics, Inc. 或版权持有人均不对因本软件或使用或以其他方式处置本软件而
 产生、引发或与之相关的任何索赔、损害赔偿或其他责任承担责任，无论是基于合同诉讼、
 侵权诉讼还是其他法律依据。
 
 --------------------------------------------------------------------------------
 6. 适用法律与效力优先语言
 --------------------------------------------------------------------------------
-6.1 适用法律与司法管辖。本双重许可声明及任何商业许可协议均受中华人民共和国法律
-    管辖并按其解释，不适用其法律冲突原则。因本双重许可声明或任何商业许可协议
+6.1 适用法律与司法管辖。除已签署的商业许可另有约定外，本双重许可声明（不包括
+    GNU AGPL-3.0 原文及方案一项下授予的权利）及任何商业许可协议均受中华人民共和国
+    法律管辖并按其解释，不适用其法律冲突原则。因本双重许可声明或任何商业许可协议
     （除非商业许可协议另有书面约定）引起的或与之相关的任何争议，均应提交中华
-    人民共和国上海市徐汇区有管辖权的人民法院管辖。
+    人民共和国上海市徐汇区有管辖权的人民法院管辖。本第 6 条不对行使方案一项下
+    授予的权利施加任何额外限制。
 
 6.2 效力优先语言。就方案一（GNU AGPL-3.0）而言，以自由软件基金会发布的官方英文
     文本为准。就本双重许可声明而言，如英文版本与中文版本之间存在任何不一致、歧义
     或冲突，以英文版本为准。
+
+--------------------------------------------------------------------------------
+7. 第三方组件
+--------------------------------------------------------------------------------
+第三方组件（如有）仍受其自身许可条款及声明约束。方案二仅适用于 VIRobotics, Inc.
+拥有或控制授予该方案所需权利的本软件，不取代或排除任何第三方许可义务。

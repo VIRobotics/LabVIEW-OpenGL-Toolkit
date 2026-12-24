@@ -29,7 +29,8 @@ To build your own scene, place a .NET Container on your front panel and select t
 
 ## Documentation
 
-- [User Manual & API Reference (简体中文)](docs/API.zh-CN.md) — detailed parameter tables for all 50 subVIs, coordinate/matrix/color conventions, STL/WRL import limits, demo controls, typical call order, and test results.
+- [User Manual & API Reference (English)](docs/API.md) — detailed parameter tables for all 50 subVIs, coordinate/matrix/color conventions, STL/WRL import limits, demo controls, typical call order, and test results.
+- [使用手册与 API 参考（简体中文）](docs/API.zh-CN.md) — same content in Chinese.
 
 ## Build from source
 
@@ -41,15 +42,18 @@ This toolkit is **dual-licensed** (with no revenue threshold):
 
 `SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-VIRobotics-Commercial`
 
-- **GNU AGPL-3.0 (Open-Source)** — See [LICENSE](LICENSE) for the full, unmodified GNU Affero General Public License v3.0 text. Free for open-source, academic, research, and other uses that comply with AGPL-3.0 terms (including source-code disclosure for distributed or network-hosted derivative works).
-- **Commercial / Enterprise License** — See [LICENSE-COMMERCIAL](LICENSE-COMMERCIAL) for the full English/Chinese dual-license terms. Required for closed-source products, internal enterprise tools, or bundled/SaaS deployments without AGPL-3.0 source-code disclosure.
+- **GNU AGPL-3.0 (Open-Source)** — See [LICENSE](LICENSE) for the full, unmodified GNU Affero General Public License v3.0 text. It is free of charge for users who comply with its terms. Conveying covered works and remote network interaction with a modified version may trigger Corresponding Source obligations under Sections 4–6 and 13, respectively.
+- **Commercial / Enterprise License** — See [LICENSE-COMMERCIAL](LICENSE-COMMERCIAL) for the full English/Chinese dual-license notice. A separate signed Commercial License is required when you want to engage in activities covered by applicable AGPL obligations without complying with them. Merely receiving or running the Software, or purely internal use, does not by itself require a Commercial License.
 
 | Use Case | GNU AGPL-3.0 ([LICENSE](LICENSE)) | Commercial License ([LICENSE-COMMERCIAL](LICENSE-COMMERCIAL)) |
 | --- | :---: | :---: |
 | Open-source projects / academic & research use | Free (under AGPL-3.0) | Not required |
-| Closed-source commercial products & client deliverables | Not permitted | **Required** |
-| Internal company tools (closed-source) | Not permitted | **Required** |
-| LabVIEW EXE / Installer / PPL, hardware, or SaaS (closed-source) | Not permitted | **Required** |
+| Internal use within a single legal entity — no distribution, no remote network interaction | Permitted, no source disclosure required | Not required |
+| Distributed closed-source commercial products & client deliverables | Allowed only if all applicable AGPL obligations, including Corresponding Source requirements, are met | **Required** to stay closed-source where AGPL applies |
+| Internal tools conveyed to another legal entity (affiliate, subsidiary), or a modified version used by users over a computer network | Corresponding Source must be provided or offered to the applicable recipients or remote users as required by AGPL | **Required** to avoid these obligations |
+| Closed-source LabVIEW EXE / Installer / PPL, hardware, or modified SaaS deployments | Allowed only if all applicable AGPL obligations are met | **Required** to stay closed-source where AGPL applies |
+
+AGPL-3.0 attaches no conditions to use that involves neither conveying the software nor remote network interaction with a modified version (Sections 2 and 13), so purely internal use does not require a Commercial License. Separate and independent works in a mere aggregate are not automatically subject to AGPL. This table is a summary; the license texts control.
 
 ## Contact
 

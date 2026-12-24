@@ -1,4 +1,4 @@
-[← 返回中文 README](../README.zh-CN.md) | [English README](../README.md)
+[← 返回中文 README](../README.zh-CN.md) | [English README](../README.md) | [English Manual](API.md)
 
 # LabVIEW OpenGL Toolkit 1.1 使用手册与 API 参考
 
