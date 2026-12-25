@@ -12,6 +12,20 @@
 - 支持点云、粒子、线段与三角形的彩色顶点批次，并提供透明与加法混合
 - 按功能分类整理的 50 个工具包子 VI，位于 [VIs](VIs/)
 
+## 界面预览
+
+### 机械臂场景
+
+![包含多关节机械臂、STL 工件和场景控制面板的交互式三维场景](docs/images/opengl-scene-demo.jpg)
+
+### 黑洞潮汐模拟
+
+![包含吸积盘、物质流和双极喷流的黑洞潮汐瓦解演示](docs/images/black-hole-tidal-demo.jpg)
+
+### 工具包子 VI
+
+![按功能分类整理的工具包子 VI 总览](docs/images/toolkit-subvis.jpg)
+
 ## 快速开始
 
 本工具包已在 Windows 上的 **LabVIEW 2014 SP1（32 位）** 与 **.NET Framework 4.8** 环境下实测通过（64 位 LabVIEW 尚未实测）。

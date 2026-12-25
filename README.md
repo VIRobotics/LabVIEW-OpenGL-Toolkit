@@ -12,6 +12,20 @@ A Windows 3D visualization toolkit from **VIRobotics**. Embed an OpenGL viewport
 - Colored vertex batches for point clouds, particles, lines, and triangles, with alpha and additive blending
 - 50 toolkit subVIs organized by function in [VIs](VIs/)
 
+## Screenshots
+
+### Robot scene
+
+![Interactive robot scene with an articulated arm, STL workpiece, and scene controls](docs/images/opengl-scene-demo.jpg)
+
+### Black hole tidal simulation
+
+![Black hole tidal disruption demo with an accretion disk, debris stream, and bipolar jets](docs/images/black-hole-tidal-demo.jpg)
+
+### Toolkit subVIs
+
+![Overview of the toolkit subVIs organized by function](docs/images/toolkit-subvis.jpg)
+
 ## Quick start
 
 The toolkit was tested on Windows with **LabVIEW 2014 SP1 (32-bit)** and **.NET Framework 4.8** (64-bit LabVIEW has not been tested yet).
