@@ -8,7 +8,7 @@
 - The released VIPM package (`virobotics_lib_opengl-1.0.0.3.vip`) requires **LabVIEW 18.0 (2018) or later** and will not install on older versions. The open-source code in this repository runs on LabVIEW 2014 SP1 (32-bit); to install on LabVIEW 2014 as a package, build the package yourself with VIPM.
 - The control is a WinForms `UserControl` in an AnyCPU assembly that uses Windows WGL / OpenGL 1.1 directly.
 - No OpenTK, no extra native DLLs, and no COM registration required.
-- **64-bit LabVIEW has not been tested yet.**
+- **64-bit LabVIEW has been tested and works.**
 
 ## 1. Running the examples
 
@@ -208,4 +208,4 @@ The DLL API maps one to one onto the methods wrapped by the subVIs, and the libr
 - On LabVIEW 2014 SP1 (32-bit), all 44 basic subVIs of version 1.0 were built and verified in a chain: each VI's run state and connector pane terminals were checked, and temporary test VIs called them in sequence. Measured results: correct parent IDs, translation returning (2, 2, 3), scale returning (4, 2, 2), model import and queries working, 12 objects before clearing and 0 after, and a LabVIEW error cluster of `(False, 0, empty string)`.
 - The robot arm main VI was built with `VIs/Ctl/OpenGL_Ctl.ctl` and actually run on a LabVIEW front panel, testing automatic joint motion, manual joint angles, gripper scale, workpiece translation, lighting, grid toggle, normal stop, and re-run. Measured: 34 scene objects, about 32–37 FPS, and empty LabVIEW error clusters and renderer error output.
 - Version 1.1 extends the toolkit to **50 subVIs**; the new vertex batches, render styles, lighting switch, billboard, and fit-bounds control were verified in the black hole tidal disruption demo (6,300 dynamic particles, about 31–36 FPS).
-- 64-bit LabVIEW has not been tested yet.
+- 64-bit LabVIEW has been tested and works.

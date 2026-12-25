@@ -28,7 +28,7 @@
 
 ## 快速开始
 
-本工具包已在 Windows 上的 **LabVIEW 2014 SP1（32 位）** 与 **.NET Framework 4.8** 环境下实测通过（64 位 LabVIEW 尚未实测）。
+本工具包已在 Windows 上使用 **.NET Framework 4.8**，分别在 **LabVIEW 2014 SP1（32 位）** 与 **64 位 LabVIEW** 环境下实测通过。
 
 1. 下载或克隆本仓库，并保持原有目录结构完整。
 2. 在 LabVIEW 中打开下方任一示例 VI，点击 **Run** 运行。

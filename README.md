@@ -28,7 +28,7 @@ A Windows 3D visualization toolkit from **VIRobotics**. Embed an OpenGL viewport
 
 ## Quick start
 
-The toolkit was tested on Windows with **LabVIEW 2014 SP1 (32-bit)** and **.NET Framework 4.8** (64-bit LabVIEW has not been tested yet).
+The toolkit has been tested on Windows with **LabVIEW 2014 SP1 (32-bit)** and **64-bit LabVIEW**, using **.NET Framework 4.8**.
 
 1. Download or clone the repository and keep its directory structure intact.
 2. Open one of the example VIs below in LabVIEW and click **Run**.

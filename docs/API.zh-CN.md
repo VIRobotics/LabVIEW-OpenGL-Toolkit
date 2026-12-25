@@ -8,7 +8,7 @@
 - 已发布的 VIPM 安装包（`virobotics_lib_opengl-1.0.0.3.vip`）要求 **LabVIEW 18.0（2018）及以上**，无法在更低版本上安装。本仓库的开源代码可在 LabVIEW 2014 SP1（32 位）上运行；如需在 LabVIEW 2014 上以安装包形式使用，请使用 VIPM 自行打包。
 - 控件为 WinForms `UserControl`，程序集为 AnyCPU，内部直接使用 Windows WGL / OpenGL 1.1。
 - 不需要安装 OpenTK、额外的原生 DLL 或注册 COM。
-- **64 位 LabVIEW 尚未实测。**
+- **64 位 LabVIEW 已实测可用。**
 
 ## 1. 快速运行示例
 
@@ -208,4 +208,4 @@ DLL API 和子 VI 封装的方法一一对应，类库还公开了 `RenderedFram
 - 本机 LabVIEW 2014 SP1（32 位）在 1.0 版中已生成并串联验证全部 44 个基础子 VI：检查每个 VI 的程序状态和连线板端子，并通过临时测试 VI 串联调用。实测对象父 ID 正确、平移返回 (2, 2, 3)、缩放返回 (4, 2, 2)，模型导入及查询正常，清空前对象数 12，清空后为 0，LabVIEW error cluster 为 `(False, 0, 空字符串)`。
 - 使用 `VIs/Ctl/OpenGL_Ctl.ctl` 完成机械臂主 VI，并在 LabVIEW 前面板中实际运行，通过自动关节运动、手动关节角、夹爪缩放、工件位移、灯光、网格切换、正常停止和重新运行测试。实测 34 个场景对象，帧率约 32–37 FPS，LabVIEW 错误簇与渲染器错误输出为空。
 - 1.1 版将工具包扩展至 **50 个子 VI**，新增的顶点批次、渲染样式、光照开关、Billboard 及取景包围盒控制已通过黑洞潮汐瓦解示例（6,300 动态粒子，约 31–36 FPS）实测验证。
-- 64 位 LabVIEW 尚未实测。
+- 64 位 LabVIEW 已实测可用。
