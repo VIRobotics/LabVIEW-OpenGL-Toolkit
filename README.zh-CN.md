@@ -20,6 +20,10 @@
 2. 在 LabVIEW 中打开下方任一示例 VI，点击 **Run** 运行。
 3. 在视口中左键拖动环绕观察，右键或中键拖动平移，滚轮缩放，按 `F` 自动取景，按 `R` 重置视角。
 
+### VIPM 安装包
+
+已发布的 VIPM 安装包（`virobotics_lib_opengl-1.0.0.3.vip`）声明要求 **LabVIEW 18.0（2018）及以上**，因此 VIPM 无法在更低版本上安装。本仓库的开源代码（[VIs](VIs/) 下的子 VI 与 `LabVIEW.OpenGL.dll` 渲染库）是在 **LabVIEW 2014 SP1（32 位）** 上开发并实测的，直接克隆仓库即可在该版本使用。如需在 LabVIEW 2014 上以安装包形式使用，请使用 VIPM 自行打包。
+
 | 示例 | 内容说明 |
 | --- | --- |
 | [OpenGL Scene Demo.vi](OpenGL%20Scene%20Demo.vi) | 多级变换机械臂示例，含 WRL 夹爪、STL 工件与交互式光照 |

@@ -5,6 +5,7 @@
 ## 运行环境
 
 - 适用于 Windows 上的 **LabVIEW 2014 SP1（32 位）** 及 **.NET Framework 4.8**。
+- 已发布的 VIPM 安装包（`virobotics_lib_opengl-1.0.0.3.vip`）要求 **LabVIEW 18.0（2018）及以上**，无法在更低版本上安装。本仓库的开源代码可在 LabVIEW 2014 SP1（32 位）上运行；如需在 LabVIEW 2014 上以安装包形式使用，请使用 VIPM 自行打包。
 - 控件为 WinForms `UserControl`，程序集为 AnyCPU，内部直接使用 Windows WGL / OpenGL 1.1。
 - 不需要安装 OpenTK、额外的原生 DLL 或注册 COM。
 - **64 位 LabVIEW 尚未实测。**

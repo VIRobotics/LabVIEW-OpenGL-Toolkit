@@ -20,6 +20,10 @@ The toolkit was tested on Windows with **LabVIEW 2014 SP1 (32-bit)** and **.NET 
 2. Open one of the example VIs below in LabVIEW and click **Run**.
 3. Drag in the viewport to orbit, right- or middle-drag to pan, scroll to zoom, press `F` to fit view, and press `R` to reset view.
 
+### VIPM package
+
+The released VIPM package (`virobotics_lib_opengl-1.0.0.3.vip`) declares **LabVIEW 18.0 (2018) or later**, so VIPM refuses to install it on older versions. The open-source code in this repository — the subVIs under [VIs](VIs/) and the `LabVIEW.OpenGL.dll` rendering library — is developed and tested on **LabVIEW 2014 SP1 (32-bit)**, and cloning the repository is enough to use it there. To install on LabVIEW 2014 as a package, build the package yourself from this repository with VIPM.
+
 | Example | What it shows |
 | --- | --- |
 | [OpenGL Scene Demo.vi](OpenGL%20Scene%20Demo.vi) | An articulated robot with nested transforms, a WRL gripper, an STL workpiece, and interactive lighting |

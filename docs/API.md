@@ -5,6 +5,7 @@
 ## Requirements
 
 - **LabVIEW 2014 SP1 (32-bit)** on Windows with **.NET Framework 4.8**.
+- The released VIPM package (`virobotics_lib_opengl-1.0.0.3.vip`) requires **LabVIEW 18.0 (2018) or later** and will not install on older versions. The open-source code in this repository runs on LabVIEW 2014 SP1 (32-bit); to install on LabVIEW 2014 as a package, build the package yourself with VIPM.
 - The control is a WinForms `UserControl` in an AnyCPU assembly that uses Windows WGL / OpenGL 1.1 directly.
 - No OpenTK, no extra native DLLs, and no COM registration required.
 - **64-bit LabVIEW has not been tested yet.**
